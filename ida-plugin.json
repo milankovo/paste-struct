@@ -1,0 +1,23 @@
+{
+    "IDAMetadataDescriptorVersion": 1,
+    "plugin": {
+        "name": "paste-struct",
+        "version": "1.0.0",
+        "entryPoint": "paste_struct.py",
+        "description": "Applies the last used struct type to operands in the disassembly view",
+        "license": "MIT",
+        "urls": {
+            "repository": "https://github.com/milankovo/paste-struct"
+        },
+        "authors": [
+            {
+                "name": "Milankovo",
+                "email": "paste-struct@noreply.github.com"
+            }
+        ],
+        "idaVersions": ">=9.0",
+        "platforms": ["windows-x86_64", "linux-x86_64", "macos-x86_64", "macos-aarch64"],
+        "categories": ["api-scripting-and-automation", "ui-ux-and-visualization"],
+        "keywords": ["struct", "operand", "convenience"]
+    }
+}
